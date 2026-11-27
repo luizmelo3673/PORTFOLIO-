@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Luiz Filipe: sobre mim, projetos e hobbies.">
+
+    <title>Luiz Filipe | Portfólio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- FUNDO E EFEITOS -->
+    <canvas id="fundo" aria-hidden="true"></canvas>
+    <div class="glow" id="glow" aria-hidden="true"></div>
+    <div class="progresso" id="progresso"></div>
+
+
+    <!-- CABEÇALHO E MENU -->
+    <header class="topo">
+
+        <a href="#inicio" class="logo">LUIZ<span>FILIPE</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="menu">
+            <a href="#sobre">Sobre</a>
+            <a href="#formacao">Trajetória</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#hobby">Hobbies</a>
+            <a href="#contato">Contato</a>
+
+            <button class="tema" id="temaBtn" aria-label="Trocar cor de destaque">
+                ◐
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- INÍCIO -->
+        <section id="inicio" class="hero">
+
+            <div class="avatar-wrap">
+                <img src="images/foto.jpg" alt="Foto de Luiz Filipe" class="avatar">
+            </div>
+
+            <p class="eyebrow">Olá, eu sou</p>
+
+            <h1>Luiz Filipe de Melo Dias</h1>
+
+            <p class="digitando">
+                Estudante de ADS ·
+                <span id="digitado"></span>
+                <span class="cursor">|</span>
+            </p>
+
+            <div class="acoes">
+                <a href="#projetos" class="btn">Ver projetos</a>
+                <a href="#contato" class="btn fantasma">Falar comigo</a>
+            </div>
+
+            <a href="#sobre" class="rolar" aria-label="Rolar para baixo">
+                ⌄
+            </a>
+
+        </section>
+
+
+        <!-- SOBRE MIM -->
+        <section id="sobre" class="secao reveal">
+
+            <span class="rotulo">01 / Sobre</span>
+
+            <h2>Sobre mim</h2>
+
+            <div class="duas">
+
+                <div>
+
+                    <p>
+                        Sou estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web e programação. Tenho 19 anos e estou sempre em busca de novos desafios para aprimorar minhas habilidades.
+                    </p>
+
+                    <p>
+                        Sou apaixonado por tecnologia e estou constantemente aprendendo novas linguagens e frameworks para me manter atualizado no mercado.
+                    </p>
+
+                </div>
+
+                <div class="stats">
+
+                    <div>
+                        <b data-alvo="3">0</b>
+                        <small>Projetos</small>
+                    </div>
+
+                    <div>
+                        <b data-alvo="19">0</b>
+                        <small>Anos</small>
+                    </div>
+
+                    <div>
+                        <b data-alvo="5">0</b>
+                        <small>Tecnologias</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h3 class="sub">Habilidades</h3>
+
+            <div class="skills">
+
+                <div class="skill">
+                    <span>HTML</span>
+                    <i style="--n:80%"></i>
+                </div>
+
+                <div class="skill">
+                    <span>CSS</span>
+                    <i style="--n:70%"></i>
+                </div>
+
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <i style="--n:55%"></i>
+                </div>
+
+                <div class="skill">
+                    <span>C</span>
+                    <i style="--n:75%"></i>
+                </div>
+
+                <div class="skill">
+                    <span>Git</span>
+                    <i style="--n:60%"></i>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRAJETÓRIA -->
+        <section id="formacao" class="secao reveal">
+
+            <span class="rotulo">02 / Trajetória</span>
+
+            <h2>Minha trajetória</h2>
+
+            <div class="timeline">
+
+                <div class="item">
+                    <h3>Análise e Desenvolvimento de Sistemas</h3>
+                    <p>
+                        Graduação em andamento, com foco em desenvolvimento web e programação.
+                    </p>
+                </div>
+
+                <div class="item">
+                    <h3>Primeiros projetos em C</h3>
+                    <p>
+                        Programas modularizados com manipulação de matrizes, arquivos e controle de fluxo.
+                    </p>
+                </div>
+
+                <div class="item">
+                    <h3>Desenvolvimento web</h3>
+                    <p>
+                        Construção de sites com HTML, CSS e JavaScript, versionados com Git e GitHub.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJETOS -->
+        <section id="projetos" class="secao reveal">
+
+            <span class="rotulo">03 / Projetos</span>
+
+            <h2>Projetos</h2>
+
+            <div class="grid">
+
+                <!-- PROJETO 01 -->
+                <article class="card tilt">
+
+                    <span class="num">01</span>
+
+                    <h3>Calculadora de Matrizes</h3>
+
+                    <p>
+                        Calculadora de matrizes em C. O usuário escolhe a quantidade de matrizes, informa os valores e realiza operações matemáticas.
+                    </p>
+
+                    <ul class="tags mini">
+                        <li>C</li>
+                        <li>Matrizes</li>
+                        <li>Modularização</li>
+                    </ul>
+
+                    <a href="https://github.com/luizmelo3673" target="_blank" rel="noopener">
+                        Ver no GitHub →
+                    </a>
+
+                </article>
+
+
+                <!-- PROJETO 02 -->
+                <article class="card tilt">
+
+                    <span class="num">02</span>
+
+                    <h3>Cadastro de Equipamentos</h3>
+
+                    <p>
+                        Sistema simples em C que cadastra equipamentos, grava as informações em arquivo de texto e consulta os registros.
+                    </p>
+
+                    <ul class="tags mini">
+                        <li>C</li>
+                        <li>Arquivos</li>
+                        <li>CRUD</li>
+                    </ul>
+
+                    <a href="https://github.com/luizmelo3673" target="_blank" rel="noopener">
+                        Ver no GitHub →
+                    </a>
+
+                </article>
+
+
+                <!-- PROJETO 03 -->
+                <article class="card tilt">
+
+                    <span class="num">03</span>
+
+                    <h3>Monitoramento de Temperatura</h3>
+
+                    <p>
+                        Recebe temperaturas, identifica valores acima do limite e encerra o monitoramento após três leituras consecutivas acima dele.
+                    </p>
+
+                    <ul class="tags mini">
+                        <li>C</li>
+                        <li>Laços</li>
+                        <li>Condições</li>
+                    </ul>
+
+                    <a href="https://github.com/luizmelo3673" target="_blank" rel="noopener">
+                        Ver no GitHub →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOBBIES -->
+        <section id="hobby" class="secao reveal">
+
+            <span class="rotulo">04 / Hobbies</span>
+
+            <h2>Fora do código</h2>
+
+            <div class="grid dois">
+
+                <article class="card tilt">
+
+                    <span class="icone">🎯</span>
+
+                    <h3>Atirador esportivo</h3>
+
+                    <p>
+                        Prática que exige foco, disciplina, controle da respiração e muita precisão.
+                    </p>
+
+                </article>
+
+                <article class="card tilt">
+
+                    <span class="icone">🐕</span>
+
+                    <h3>Pastor alemão</h3>
+
+                    <p>
+                        Crio e adestro um pastor alemão, o que exige paciência e constância no treino.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <button class="btn" id="fatoBtn">
+                Curiosidade aleatória
+            </button>
+
+            <p id="fato" class="fato" aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section id="contato" class="secao reveal">
+
+            <span class="rotulo">05 / Contato</span>
+
+            <h2>Vamos conversar?</h2>
+
+            <div class="duas">
+
+                <form id="form" class="form">
+
+                    <input id="fNome" placeholder="Seu nome" required>
+
+                    <input id="fEmail" type="email" placeholder="Seu e-mail" required>
+
+                    <textarea id="fMsg" rows="4" placeholder="Sua mensagem" required></textarea>
+
+                    <button class="btn" type="submit">
+                        Enviar por e-mail
+                    </button>
+
+                </form>
+
+
+                <!-- LINKS DE CONTATO -->
+                <div class="links">
+
+                    <a href="mailto:luizmello011iwj@gmail.com">
+                        ✉ E-mail
+                    </a>
+
+                    <a href="https://github.com/luizmelo3673" target="_blank" rel="noopener">
+                        ⌘ GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/luiz-filipe-2221893b7/" target="_blank" rel="noopener">
+                        in LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+        © <span id="ano"></span> Luiz Filipe de Melo Dias. Feito com HTML, CSS e JavaScript.
+    </footer>
+
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <button class="topo-btn" id="topoBtn" aria-label="Voltar ao topo">
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
+
